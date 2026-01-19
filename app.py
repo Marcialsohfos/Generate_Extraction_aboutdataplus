@@ -55,6 +55,18 @@ st.markdown("""
     .download-btn {
         background-color: #2196F3 !important;
     }
+    .footer {
+        text-align: center;
+        color: #666;
+        font-size: 0.8rem;
+        margin-top: 2rem;
+        padding-top: 1rem;
+        border-top: 1px solid #ddd;
+    }
+    .powered-by {
+        font-weight: bold;
+        color: #1f77b4;
+    }
 </style>
 """, unsafe_allow_html=True)
 
@@ -488,14 +500,16 @@ else:
         st.session_state.sample_data = True
         st.rerun()
 
-# Pied de page
+# Pied de page avec crédit
 st.markdown("---")
 st.markdown(
     """
-    <div style="text-align: center; color: #666; font-size: 0.8rem;">
+    <div class="footer">
     🔬 <b>Extraction de Données Flexible</b> v2.0 • Déployé sur Streamlit Cloud
     <br>
     Supporte tous formats de données • Extraction intelligente • Export multiple
+    <br><br>
+    <span class="powered-by">Powered by Lab_Math et SCSM GROUP and CIE</span>
     </div>
     """,
     unsafe_allow_html=True
